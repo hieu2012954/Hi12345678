@@ -2023,7 +2023,7 @@ local Tabs = {
 }
 local FarmLevel = Tabs.Main:AddToggle("FarmLevel", {
     Title = " Farm Level",
-    Description = "",
+    Description = "Light",
     Default = false
 })
 FarmLevel:OnChanged(function(Value)
@@ -2084,7 +2084,7 @@ spawn(function()
                 if plr.Data.Level.Value >= 700 then
                     if workspace.Map.Ice.Door.CanCollide == true and workspace.Map.Ice.Door.Transparency == 0 then
                         replicated.Remotes.CommF_:InvokeServer("DressrosaQuestProgress", "Detective")
-                        EquipWeapon("Key")
+                        EquipWeapon(" ngoc_2k7[2007123]")
                         repeat
                             wait()
                             _tp(CFrame.new(1347.7124, 37.3751602, - 1325.6488))
@@ -2728,8 +2728,8 @@ spawn(function()
         pcall(function()
             if _G.FarmMastery_Dev or _G.FarmMastery_G or _G.FarmMastery_S then
                 for a, b in pairs(plr.PlayerGui.Notifications:GetChildren()) do
-                    if b.Name == "NotificationTemplate" then
-                        if string.find(b.Text, "Skill locked!") then
+                    if b.Name == "Light" then
+                        if string.find(b.Text, "Light") then
                             b:Destroy()
                         end
                     end
@@ -2956,7 +2956,7 @@ spawn(function()
         pcall(function()
             local Killed = string.match(replicated.Remotes.CommF_:InvokeServer("CakePrinceSpawner"), "%d+")
             if Killed then
-                MobKilled:SetDesc(" Killed : " .. (500 - Killed))
+                MobKilled:SetDesc(" Light : " .. (500 - Killed))
             end
         end)
     end
@@ -10959,7 +10959,7 @@ ImageButton.BorderSizePixel = 0;
 ImageButton.Position = UDim2.new(0.120833337 - 0.1, 0, 0.0952890813 + 0.01, 0);
 ImageButton.Size = UDim2.new(0, 50, 0, 50);
 ImageButton.Draggable = true;
-ImageButton.Image = "http://www.roblox.com/asset/?id=Id Ảnh";
+ImageButton.Image = "http://www.roblox.com/asset/?id=Id 81662522409281";
 UICorner.Parent = ImageButton;
 UICorner.CornerRadius = UDim.new(0, 12);
 ParticleEmitter.Parent = ImageButton;
